@@ -1,0 +1,74 @@
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+  max-width: 400px;
+  margin: auto;
+  background-color: #1f1f1f; /* dark background */
+  padding: 16px;
+  border-radius: 16px;
+  overflow-y: auto;
+}
+
+.message {
+  display: flex;
+  align-items: flex-end;
+  max-width: 80%;
+  margin: 4px 0;
+}
+
+.message .bubble {
+  padding: 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  color: white;
+}
+
+.message.user .bubble {
+  background-color: #b91c1c; /* dark red */
+  margin-left: auto;
+}
+
+.message.ai .bubble {
+  background-color: #333333; /* dark gray */
+  margin-right: auto;
+}
+
+.message img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin: 0 8px;
+}
+
+.typing {
+  display: flex;
+  align-items: flex-end;
+}
+
+.typing .dots span {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+  margin-right: 4px;
+  animation: bounce 1s infinite;
+}
+
+.typing .dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing .dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
